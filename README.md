@@ -1,16 +1,45 @@
-## Hi there 👋
+## Alessandra
 
-<!--
-**Alessandra-Izo/Alessandra-Izo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Estudante de Ciência de Dados`**
 
-Here are some ideas to get you started:
+👋 Me chamo Alessandra,
+sou Engenheira Química de formação, o que me deu uma base analítica sólida para investigação e resolução de problemas. Atualmente, atuo como Talent Acquisition, unindo a visão de pessoas à estratégia de negócios, enquanto me especializo em Ciência de Dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Meu objetivo é integrar o raciocínio lógico da engenharia com a análise de dados para gerar insights que transformem processos e tomadas de decisão.
+
+🔭 Foco atual: SQL, Python, Estatística e Visualização de Dados.
+
+📚 Em preparação: Unindo Recrutamento Tech ao universo de Dados.
+
+💬 "Vamos conversar sobre: Recrutamento Tech, Análise e Ciência de Dados".
+---
+
+### 🤖 Linguagens e Tecnologias
+
+<img 
+align="left" 
+    alt="MySQL" 
+    title="MySQL"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+
+<br/>
+<br/>
